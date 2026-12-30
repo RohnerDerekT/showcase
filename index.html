@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strata spray booth filters</title>
+<meta name="description" content="A four-layer exhaust filter for industrial spray booths. It stops 99.4% of overspray and lasts 30 shifts.">
+<meta property="og:title" content="Strata spray booth filters">
+<meta property="og:description" content="A four-layer exhaust filter for industrial spray booths. It stops 99.4% of overspray and lasts 30 shifts.">
+<meta name="theme-color" content="#e9eef0">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<!-- Inline because the browser checks this before an external stylesheet is guaranteed to have loaded -->
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
+<link rel="stylesheet" href="css/site.css">
+<script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('live')</script>
+<script defer src="vendor/gsap.min.js"></script>
+<script defer src="vendor/ScrollTrigger.min.js"></script>
+<script defer src="vendor/motion.js"></script>
+<link rel="modulepreload" href="vendor/three.min.js">
+<script type="module" src="js/home.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Main"><div class="wrap">
+  <a class="logo" href="index.html">Strata</a>
+  <a href="#layers">Inside</a>
+  <a href="#spray">Try it</a>
+  <a class="keep" href="strata.html">Shop</a>
+  <button class="icon-btn" data-bag-open aria-label="Open bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4zM9 10V7a3 3 0 0 1 6 0v3"/></svg><span class="count" data-bag-count hidden></span></button>
+</div></nav>
+<main id="main">
+<section class="stage" id="layers">
+  <div class="hero wrap">
+    <h1><span data-rise>Color in.</span> <span data-rise>Clear out.</span></h1>
+    <img class="still" src="assets/strata.webp" width="1200" height="1200" alt="Strata filter: a square steel frame holding a honeycomb baffle">
+    <div class="hero-foot">
+      <p data-rise>Strata is a four-layer exhaust filter for industrial spray booths. It stops 99.4% of overspray before it reaches your fan.</p>
+      <div class="cta" data-rise><a class="btn" href="strata.html">Shop Strata</a><a class="link" href="#spray">Try the spray gun</a></div>
+    </div>
+  </div>
+  <div class="story wrap">
+    <canvas class="stage-canvas" aria-hidden="true"></canvas>
+    <img class="still" src="assets/strata-apart.webp" width="1600" height="900" loading="lazy" alt="The filter taken apart: steel frame, honeycomb baffle, glass fiber, pleated media, wire grid and rear frame">
+    <ol class="steps">
+      <li class="step"><h2>Baffle</h2><p>Open kraft cells catch the heaviest droplets and spread the spray across the whole face, so no single spot clogs first.</p></li>
+      <li class="step"><h2>Loft</h2><p>Loose glass fiber gives wet paint somewhere to land. It holds most of the load and still lets air through.</p></li>
+      <li class="step"><h2>Pleat</h2><p>Eleven square feet of synthetic media, folded into less than three. This is where the fine, dry dust stops.</p></li>
+      <li class="step"><h2>Grid</h2><p>Welded steel wire keeps everything flat against the pull of the fan, even when the filter is full.</p></li>
+      <li class="step"><h2>Full at 4.2 lb</h2><p>That’s about 30 shifts of paint in one filter. Then it slides out and a clean one slides in.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="spray" id="spray">
+  <div class="wrap spray-head"><h2>Go on, spray it.</h2><p>Move to aim. Press and hold to open the gun up. You’re looking at the filter from the side.</p></div>
+  <div class="spray-canvas" role="img" aria-label="Interactive demo: a spray gun fires paint at a filter, which stops nearly all of it"></div>
+  <div class="wrap spray-bar">
+    <p class="tally"><b data-caught>0%</b> caught so far</p>
+    <fieldset class="paint-pick" id="spray-paint"><legend class="sr">Paint color</legend><div class="swatches"></div><output></output></fieldset>
+    <button class="link" data-new-filter>Fit a clean filter</button>
+  </div>
+</section>
+
+<section class="numbers"><div class="wrap">
+  <h2 data-reveal>Your fan should move air, not paint.</h2>
+  <dl class="figures">
+    <div class="lead" data-reveal><dt>of overspray stopped, measured by weight with high-solids enamel at 150 feet per minute.</dt><dd>99.4<small>%</small></dd></div>
+    <div data-reveal><dt>between changes on a one-gun booth. A plain fiberglass pad lasts about nine.</dt><dd>30<small>shifts</small></dd></div>
+    <div data-reveal><dt>of pressure drop when new, so the fan isn’t working against a clean filter.</dt><dd>0.08<small>in. w.g.</small></dd></div>
+  </dl>
+</div></section>
+
+<section class="swap"><div class="wrap">
+  <h2 data-reveal>Changed in under a minute.</h2>
+  <ol>
+    <li><svg class="icon" viewBox="0 0 200 150" aria-hidden="true"><path d="M20 12v126M60 12v126M20 12h40M20 138h40"/><g data-from="-72,0,0"><rect class="p" x="104" y="22" width="26" height="106" rx="3"/><path class="p" d="M112 34v82M122 34v82"/></g><path d="M150 75h34M172 63l12 12-12 12"/></svg>
+      <h3>Slide out the full one</h3><p>It fits standard 20 and 24 inch tracks. No tools and no clips.</p></li>
+    <li><svg class="icon" viewBox="0 0 200 150" aria-hidden="true"><path d="M50 58l10 80h80l10-80"/><path d="M40 58h120"/><g data-from="0,-34,-24" style="transform-box:fill-box;transform-origin:center"><rect class="p" x="70" y="16" width="60" height="26" rx="3"/><path class="p" d="M80 24h40M80 34h40"/></g><path d="M82 78l4 42M118 78l-4 42M100 78v42"/></svg>
+      <h3>Bin the media</h3><p>The core pops out of its frame. The steel goes to scrap, so you throw away less.</p></li>
+    <li><svg class="icon" viewBox="0 0 200 150" aria-hidden="true"><path d="M80 12v126M120 12v126M80 12h40M80 138h40"/><g data-from="70,0,0"><rect x="87" y="22" width="26" height="106" rx="3"/><path d="M95 34v82M105 34v82"/></g><g data-from="-34,0,0"><circle class="f" cx="22" cy="48" r="5"/><circle class="f" cx="46" cy="70" r="7"/><circle class="f" cx="26" cy="98" r="4"/><circle class="f" cx="58" cy="106" r="5"/></g><path d="M140 58h38M140 75h50M140 92h38"/></svg>
+      <h3>Slide in the clean one</h3><p>Kraft side faces the gun. Turn the fan on and get back to spraying.</p></li>
+  </ol>
+</div></section>
+
+<section class="offer"><div class="wrap">
+  <div><h2>Strata</h2><p>From $148 for a case of twelve, freight included. Three sizes, ready to ship.</p><a class="btn" href="strata.html">Shop Strata</a></div>
+  <a href="strata.html" tabindex="-1" aria-hidden="true"><img src="assets/strata-loaded.webp" width="1200" height="1200" loading="lazy" alt=""></a>
+</div></section>
+</main>
+<footer class="site"><div class="wrap"><a class="logo" href="index.html">Strata</a><p>Strata is a fictional product made for a design showcase. Prices, performance figures and reviews are sample content.</p></div></footer>
+</body>
+</html>
